@@ -9,6 +9,11 @@ https://:project.pages.dev/*
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 
+# --- Ni la copie servie par le Worker « 59cezanne » (59cezanne.<compte>.workers.dev, aperçus <branche>-59cezanne.…) :
+#     constat du 07/12/2026, elle était indexable. Sans effet sur 59-cezanne.com (servi par Pages) ---
+https://:sub1.:sub2.workers.dev/*
+  X-Robots-Tag: noindex
+
 # --- Sécurité : toutes les pages et ressources ---
 /*
   X-Frame-Options: DENY
