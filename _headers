@@ -23,33 +23,36 @@ https://:sub1.:sub2.workers.dev/*
   Strict-Transport-Security: max-age=31536000
   Content-Security-Policy-Report-Only: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; connect-src 'self' https://formspree.io https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://cloudflareinsights.com; frame-src https://maps.google.com https://www.google.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://formspree.io; object-src 'none'
 
-# --- Cache : le HTML garde le comportement Pages (max-age=0, must-revalidate), avec no-transform :
-#     sans lui Cloudflare injecte le script Web Analytics (erreur console /cdn-cgi/rum). Routes HTML listées une à une
+# --- Cache : le HTML garde le comportement Pages (max-age=0, must-revalidate). « no-transform » retiré le 07/12/2026 :
+#     il empêchait Cloudflare de compresser le HTML (≈ 60 Ko au lieu de ≈ 15). Il servait à bloquer l'injection
+#     automatique du script Web Analytics, qui n'a plus lieu (site Web Analytics réglé sans installation automatique,
+#     aucune règle d'injection ; vérifié en ligne). Si le script réapparaît dans le HTML servi, couper l'injection
+#     dans Cloudflare (Web Analytics > Manage site), pas en remettant no-transform. Routes HTML listées une à une
 #     pour ne jamais chevaucher les blocs CSS/JS/images ci-dessous ---
 /
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /logements
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /visite-3d
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /localisation
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /contact
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /blog
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /blog/*
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /mentions-legales
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /merci
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /en
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /en/*
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 /404
-  Cache-Control: public, max-age=0, must-revalidate, no-transform
+  Cache-Control: public, max-age=0, must-revalidate
 
 # --- Cache : CSS/JS référencés avec ?v=<empreinte> (outils/version_assets.py, à relancer après chaque modification) ;
 #     pas de stale-while-revalidate : un visiteur ne doit jamais recevoir un HTML neuf avec un ancien CSS ---
