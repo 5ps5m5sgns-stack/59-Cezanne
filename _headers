@@ -9,8 +9,9 @@ https://:project.pages.dev/*
 https://:version.:project.pages.dev/*
   X-Robots-Tag: noindex
 
-# --- Ni la copie servie par le Worker « 59cezanne » (59cezanne.<compte>.workers.dev, aperçus <branche>-59cezanne.…) :
-#     constat du 07/12/2026, elle était indexable. Sans effet sur 59-cezanne.com (servi par Pages) ---
+# --- Garde-fou : ni une éventuelle copie de ces fichiers publiée en Worker à ressources statiques (adresses *.workers.dev,
+#     qui lisent aussi ce fichier). 59-cezanne.com est servi par Cloudflare Pages (projet « 59-cezanne », déployé depuis main),
+#     pas par un Worker ; au 14/12/2026 le compte ne compte aucun Worker « 59cezanne ». Règle sans effet sur Pages ---
 https://:sub1.:sub2.workers.dev/*
   X-Robots-Tag: noindex
 
@@ -54,11 +55,34 @@ https://:sub1.:sub2.workers.dev/*
 /404
   Cache-Control: public, max-age=0, must-revalidate
 
-# --- Cache : CSS/JS référencés avec ?v=<empreinte> (outils/version_assets.py, à relancer après chaque modification) ;
-#     pas de stale-while-revalidate : un visiteur ne doit jamais recevoir un HTML neuf avec un ancien CSS ---
-/*.css
-  Cache-Control: public, max-age=3600
-/*.js
+# --- Cache : CSS/JS appelés UNIQUEMENT avec ?v=<empreinte> (outils/version_assets.py, à relancer après chaque modification ;
+#     /visite : outils/mkpage.py ; three.js : ?v=r170). Toute modification change l'adresse appelée par le HTML (revalidé
+#     à chaque visite) : ces fichiers peuvent donc être gardés un an sans revalidation. _headers ne voit pas la chaîne de
+#     requête : les fichiers sont listés un à un (pas de /*.js) ; tout nouveau CSS/JS doit être appelé avec ?v= avant
+#     d'être ajouté ici. Les modules three.js de /vendor/three/addons/ sont importés sans empreinte : une heure seulement ---
+/style.css
+  Cache-Control: public, max-age=31536000, immutable
+/blog.css
+  Cache-Control: public, max-age=31536000, immutable
+/contact.css
+  Cache-Control: public, max-age=31536000, immutable
+/animations.js
+  Cache-Control: public, max-age=31536000, immutable
+/translations.js
+  Cache-Control: public, max-age=31536000, immutable
+/cookie.js
+  Cache-Control: public, max-age=31536000, immutable
+/contact.js
+  Cache-Control: public, max-age=31536000, immutable
+/chantier.js
+  Cache-Control: public, max-age=31536000, immutable
+/visite/visite.css
+  Cache-Control: public, max-age=31536000, immutable
+/visite/js/*
+  Cache-Control: public, max-age=31536000, immutable
+/vendor/three/three.module.min.js
+  Cache-Control: public, max-age=31536000, immutable
+/vendor/three/addons/*
   Cache-Control: public, max-age=3600
 /*.webp
   Cache-Control: public, max-age=2592000
