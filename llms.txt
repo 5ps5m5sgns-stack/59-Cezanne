@@ -18,7 +18,7 @@ Faits clés, tous tirés des pages du site (informations indicatives et non cont
 - Promoteur : PONTHIEU DH (anciennement Ponthieu Développement Holding), société par actions simplifiée créée en 2001 par Stéphane Ponthieu, SIREN 440 312 791, La Cara, 418 ancienne route des Alpes, 13080 Aix-en-Provence.
 - Blog : les guides sont des informations générales, appuyées sur des sources officielles datées ; ils ne constituent pas un conseil personnalisé.
 - In English: 59 Cézanne is a new residence at 59 avenue Paul Cézanne, 13100 Aix-en-Provence (Lauves district), sold off-plan (VEFA) by the developer PONTHIEU DH. Two homes remain available: a 138 m² four-room apartment (3 bedrooms) with an 82 m² private garden, and a 206 m² four-room duplex (3 bedrooms) with a private lift. No price or delivery date is published; visits are by appointment on +33 6 09 20 45 90.
-- Dernière mise à jour de ce fichier : 17/11/2026.
+- Dernière mise à jour de ce fichier : 14/12/2026.
 
 ## Le programme
 - [Accueil : la résidence 59 Cézanne en bref](https://59-cezanne.com/): Présentation de la résidence, les deux logements disponibles, la piscine, la situation, et six questions fréquentes (adresse, logements, piscine, visite, chantier, achat dans le neuf).
@@ -28,7 +28,7 @@ Faits clés, tous tirés des pages du site (informations indicatives et non cont
 - [Contact, visite et promoteur](https://59-cezanne.com/contact): Téléphone 06 09 20 45 90, horaires, WhatsApp, formulaire, plaquette, trois questions fréquentes (conditions, calendrier de livraison, visite) et présentation du promoteur.
 
 ## Guides : acheter dans le neuf
-- [Les carnets des Lauves : les guides](https://59-cezanne.com/blog): 37 guides sourcés sur l'achat d'un appartement neuf à Aix-en-Provence : prix, quartiers, piscine, duplex, RE2020, VEFA, financement, fiscalité.
+- [Les carnets des Lauves : les guides](https://59-cezanne.com/blog): 41 guides sourcés sur l'achat d'un appartement neuf à Aix-en-Provence : prix, quartiers, piscine, duplex, RE2020, VEFA, financement, fiscalité.
 - [Accessibilité d'un appartement neuf](https://59-cezanne.com/blog/accessibilite-appartement-neuf-ascenseur-pmr): Accessibilité d'un appartement neuf : ascenseur dès plus de deux étages, 20 % de logements accessibles, logements évolutifs, stationnement adapté.
 - [Acheter un appartement neuf à Aix-en-Provence : le guide](https://59-cezanne.com/blog/acheter-appartement-neuf-aix-en-provence): Étapes, garanties, frais et aides pour acheter un appartement neuf à Aix-en-Provence : un guide appuyé sur des sources officielles, mis à jour en novembre 2026.
 - [Acheter à deux : indivision, SCI, PACS, mariage](https://59-cezanne.com/blog/acheter-appartement-neuf-a-deux-indivision-sci-couple): Acheter un appartement neuf à deux : mariés, pacsés ou concubins, indivision ou SCI, parts, séparation, décès et droits de succession.
@@ -49,6 +49,7 @@ Faits clés, tous tirés des pages du site (informations indicatives et non cont
 - [Financer le neuf : PTZ et appels de fonds](https://59-cezanne.com/blog/financer-appartement-neuf-ptz-appels-de-fonds): Appels de fonds en VEFA, PTZ dans le neuf, apport, assurance, prêt relais : ce qu'il faut savoir pour financer un appartement neuf.
 - [Frais de notaire neuf, TVA, taxe foncière](https://59-cezanne.com/blog/frais-de-notaire-neuf-tva-taxe-fonciere): Frais de notaire neuf : 2 à 3 % du prix, TVA, exonération de taxe foncière, taxe d'aménagement. Ce que coûte un appartement neuf, sources officielles.
 - [Prix immobilier neuf Aix-en-Provence : données](https://59-cezanne.com/blog/prix-immobilier-neuf-aix-en-provence): Prix immobilier neuf Aix-en-Provence : prix au m² de l'ancien calculé sur 9 028 ventes (DVF 2021-2025), repère officiel du neuf, méthode et limites.
+- [Premier achat immobilier à Aix : aides, étapes](https://59-cezanne.com/blog/premier-achat-immobilier-aix-en-provence): Premier achat à Aix-en-Provence : budget et taux d'effort, PTZ, prêt Action Logement, TVA à 5,5 % en quartier prioritaire, bail réel solidaire, étapes.
 
 ## Guides : luxe et prestations
 - [Appartement avec jardin privatif à Aix : que vérifier](https://59-cezanne.com/blog/appartement-jardin-prive-aix-en-provence): Jouissance privative, entretien, charges, vis-à-vis, étanchéité : ce qu'il faut vérifier avant d'acheter un appartement avec jardin privatif à Aix.
@@ -57,9 +58,12 @@ Faits clés, tous tirés des pages du site (informations indicatives et non cont
 - [Appartement de luxe à Aix-en-Provence : 8 critères](https://59-cezanne.com/blog/appartement-de-luxe-aix-en-provence-criteres): Emplacement, volumes, extérieurs, exécution, acoustique, sécurité, services, documents : huit critères pour juger un appartement de luxe à Aix-en-Provence.
 - [Duplex à Aix-en-Provence : le guide d'achat](https://59-cezanne.com/blog/duplex-aix-en-provence-ascenseur-prive): Duplex à Aix-en-Provence : définition, avantages et limites, ascenseur privatif, surfaces (loi Carrez, VEFA) et liste de contrôle pour visiter.
 - [Maison ou appartement à Aix-en-Provence ?](https://59-cezanne.com/blog/maison-ou-appartement-aix-en-provence): Jardin, piscine, entretien, charges, sécurité, quartiers et règles à connaître : un comparatif pour choisir.
+- [Appartement neuf T5 à Aix : surface, budget](https://59-cezanne.com/blog/appartement-neuf-5-pieces-t5-aix-en-provence): Appartement neuf 5 pièces (T5) à Aix-en-Provence : définition, rareté, surface et prix au m² selon les données publiques, points à vérifier sur plan.
+- [Villa ou appartement neuf à Aix-en-Provence ?](https://59-cezanne.com/blog/villa-ou-appartement-neuf-aix-en-provence): Villa neuve ou appartement-villa à Aix : VEFA, CCMI ou architecte, débroussaillement, argiles, PTZ, entretien. Ce qui distingue les deux formules.
 
 ## Guides : vivre à Aix-en-Provence
 - [Aix-en-Provence ou Marseille : où acheter ?](https://59-cezanne.com/blog/aix-ou-marseille-acheter-appartement): Aix-en-Provence ou Marseille : prix au m² 2021-2025 (DVF), emploi, trajets, climat et cadre de vie comparés, sources officielles et limites à l'appui.
+- [Avenue Paul Cézanne, Aix : repères et histoire](https://59-cezanne.com/blog/avenue-paul-cezanne-aix-en-provence): Avenue Paul Cézanne à Aix : 1,4 km de montée du nord du centre aux Lauves, numéros, atelier du peintre, chemin des Lauves, bus, ce qu'il faut savoir.
 - [Appartement vue Sainte-Victoire à Aix : guide](https://59-cezanne.com/blog/appartement-vue-sainte-victoire-aix-en-provence): Orientation, hauteur, vis-à-vis, urbanisme : comment juger une vue sur la Sainte-Victoire avant d'acheter à Aix-en-Provence, et quels repères connaître.
 - [Atelier de Cézanne à Aix, Terrain des Peintres](https://59-cezanne.com/blog/cezanne-lauves-atelier-terrain-des-peintres): L'atelier des Lauves, le Terrain des Peintres, la Sainte-Victoire : un parcours cézannien à Aix-en-Provence, sur l'avenue Paul Cézanne et autour.
 - [Quartier des Lauves, Aix-en-Provence : guide](https://59-cezanne.com/blog/quartier-des-lauves-aix-en-provence): Situation, accès, écoles, patrimoine cézannien : ce que l'on peut vérifier sur le quartier des Lauves à Aix-en-Provence, avec sources et méthode.
