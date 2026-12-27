@@ -64,6 +64,10 @@ https://:sub1.:sub2.workers.dev/*
   Cache-Control: public, max-age=31536000, immutable
 /blog.css
   Cache-Control: public, max-age=31536000, immutable
+/articles.css
+  Cache-Control: public, max-age=31536000, immutable
+/une.css
+  Cache-Control: public, max-age=31536000, immutable
 /contact.css
   Cache-Control: public, max-age=31536000, immutable
 /animations.js

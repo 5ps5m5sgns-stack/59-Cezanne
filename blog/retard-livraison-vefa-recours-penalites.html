@@ -32,7 +32,7 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="stylesheet" href="/style.css?v=d968c7ca" />
-  <link rel="stylesheet" href="/blog.css?v=1e2215be" />
+  <link rel="stylesheet" href="/articles.css?v=f8dd966e" />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/gilda-display-latin.woff2" />
   <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/jost-latin.woff2" />
 
@@ -167,7 +167,7 @@
 }
   </script>
 </head>
-<body class="blog-page">
+<body class="blog-page mag mag-dossier">
 
 <a class="skip-link" href="#contenu">Aller au contenu</a>
 
@@ -220,6 +220,9 @@
         <span>13 min de lecture</span>
       </p>
     </div>
+    <figure class="post-figure mag-ouv">
+        <img sizes="(min-width: 1000px) 68vw, 100vw" fetchpriority="high" src="/articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre.webp" srcset="/articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre-800w.webp 800w, /articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre-1200w.webp 1200w, /articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre.webp 1600w" alt="Pièce en travaux avant peinture : murs en plaques de plâtre aux joints enduits, grande fenêtre cintrée et sol protégé par une bâche" width="1600" height="1200" style="object-position:50% 50%" />
+      </figure>
   </header>
 
   <div class="container post-layout">
@@ -242,42 +245,44 @@
 
     <article class="post-body">
 
-      <p class="post-lead">Votre appartement acheté sur plan devait être livré, et la date est passée. Avez-vous droit à quelque chose&nbsp;? Cela dépend de trois éléments&nbsp;: la date inscrite dans l'acte de vente, les causes de suspension que le contrat admet, et l'existence ou non d'une clause de pénalité. Ce guide montre comment calculer le retard réel, quelles preuves garder et dans quel ordre agir. Il s'appuie sur service-public.gouv.fr, l'ANIL et Légifrance, consultés le 27 décembre 2026.</p>
+      <div class="mag-w mag-tete">
+      <p class="post-lead">Votre appartement acheté sur plan devait être livré, et la date est passée. <span class="mag-ns">Avez-vous</span> droit à quelque chose&nbsp;? Cela dépend de trois éléments&nbsp;: la date inscrite dans l'acte de vente, les causes de suspension que le contrat admet, et l'existence ou non d'une clause de pénalité. Ce guide montre comment calculer le retard réel, quelles preuves garder et dans quel ordre agir. Il s'appuie sur service-public.gouv.fr, l'ANIL et Légifrance, consultés le 27 décembre 2026.</p>
       <aside class="post-essentiel" aria-labelledby="essentiel-titre">
         <p class="post-essentiel-titre" id="essentiel-titre"><span class="script">En bref</span></p>
         <ul>
-          <li><strong>La date qui compte</strong> est celle de l'acte de vente, prolongée des seules causes de suspension prévues au contrat et justifiées.</li>
-          <li><strong>Pas de pénalité automatique</strong>&nbsp;: il faut une clause pénale dans le contrat et un retard sans cause légitime.</li>
-          <li><strong>Sans clause pénale</strong>, des dommages-intérêts restent possibles, à condition de prouver le préjudice.</li>
-          <li><strong>Refuser de payer le solde</strong> tant que le logement n'est pas livré est admis, mais risqué si le contrat contient une clause résolutoire.</li>
-          <li><strong>Premier geste</strong>&nbsp;: demander par écrit la nouvelle date, la cause du retard et ses justificatifs.</li>
+          <li><span class="mag-intitule"><strong>La date qui compte</strong></span> est celle de l'acte de vente, prolongée des seules causes de suspension prévues au contrat et justifiées.</li>
+          <li><span class="mag-intitule"><strong>Pas de pénalité automatique</strong>&nbsp;:</span> il faut une clause pénale dans le contrat et un retard sans cause légitime.</li>
+          <li><span class="mag-intitule"><strong>Sans clause pénale</strong>,</span> des dommages-intérêts restent possibles, à condition de prouver le préjudice.</li>
+          <li><span class="mag-intitule"><strong>Refuser de payer le solde</strong></span> tant que le logement n'est pas livré est admis, mais risqué si le contrat contient une clause résolutoire.</li>
+          <li><span class="mag-intitule"><strong>Premier geste</strong>&nbsp;:</span> demander par écrit la nouvelle date, la cause du retard et ses justificatifs.</li>
         </ul>
       </aside>
-      <figure class="post-figure">
-        <img src="/articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre.webp" srcset="/articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre-800w.webp 800w, /articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre-1200w.webp 1200w, /articles-img/reception-appartement-neuf-reserves-checklist/visite-des-cloisons-doublage-plaques-de-platre.webp 1600w" sizes="(min-width: 801px) calc(50vw + 356px), 100vw" alt="Pièce en travaux avant peinture : murs en plaques de plâtre aux joints enduits, grande fenêtre cintrée et sol protégé par une bâche" width="1600" height="1200" loading="lazy" decoding="async" />
-      </figure>
-      
-      <h2 id="point-de-depart">À partir de quand une livraison en VEFA est-elle en retard&nbsp;?</h2>
-      <p><strong>Le retard commence le lendemain de la date limite fixée par l'acte de vente, une fois ajoutées les suspensions que le contrat autorise.</strong> La loi n'impose pas de durée type. Elle exige que l'acte de vente précise le délai de livraison (article L261-11 du Code de la construction et de l'habitation, CCH). Le vendeur doit livrer dans ce délai&nbsp;; s'il le dépasse, il engage sa responsabilité contractuelle (service-public.gouv.fr).</p>
+      </div>
+
+      <section class="mag-w mag-ch mag-ch-1">
+      <h2 id="point-de-depart">À partir de quand une livraison en VEFA <span class="mag-ns">est-elle</span> en retard&nbsp;?</h2>
+      <p class="mag-attaque"><strong>Le retard commence le lendemain de la date limite fixée par l'acte de vente, une fois ajoutées les suspensions que le contrat autorise.</strong> La loi n'impose pas de durée type. Elle exige que l'acte de vente précise le délai de livraison (article L261-11 du Code de la construction et de l'habitation, CCH). Le vendeur doit livrer dans ce délai&nbsp;; s'il le dépasse, il engage sa responsabilité contractuelle (service-public.gouv.fr).</p>
       <p>Reprenez donc l'acte signé chez le notaire, pas la plaquette ni un courriel commercial. Trois mots méritent une lecture attentive&nbsp;:</p>
       <ul>
-        <li><strong>Le délai.</strong> Il peut être écrit comme une date, un mois ou un trimestre. «&nbsp;Au plus tard le 30 juin&nbsp;» et «&nbsp;au cours du deuxième trimestre&nbsp;» mènent au même jour&nbsp;; «&nbsp;courant été&nbsp;» ne mène nulle part.</li>
-        <li><strong>«&nbsp;Achèvement&nbsp;» ou «&nbsp;livraison&nbsp;».</strong> Ce ne sont pas les mêmes étapes. L'immeuble est réputé achevé lorsque sont exécutés les ouvrages et installés les équipements indispensables à son utilisation (article R261-1 du CCH). La livraison est la remise du logement à l'acheteur. Regardez laquelle des deux votre clause vise.</li>
-        <li><strong>«&nbsp;Prorogé&nbsp;» ou «&nbsp;suspendu&nbsp;».</strong> C'est la porte d'entrée des retards dits légitimes, détaillés ci-dessous.</li>
+        <li><span class="mag-intitule"><strong>Le délai.</strong></span> Il peut être écrit comme une date, un mois ou un trimestre. «&nbsp;Au plus tard le 30 juin&nbsp;» et «&nbsp;au cours du deuxième trimestre&nbsp;» mènent au même jour&nbsp;; «&nbsp;courant été&nbsp;» ne mène nulle part.</li>
+        <li><span class="mag-intitule"><strong>«&nbsp;Achèvement&nbsp;» ou «&nbsp;livraison&nbsp;».</strong></span> Ce ne sont pas les mêmes étapes. L'immeuble est réputé achevé lorsque sont exécutés les ouvrages et installés les équipements indispensables à son utilisation (article R261-1 du CCH). La livraison est la remise du logement à l'acheteur. Regardez laquelle des deux votre clause vise.</li>
+        <li><span class="mag-intitule"><strong>«&nbsp;Prorogé&nbsp;» ou «&nbsp;suspendu&nbsp;».</strong></span> C'est la porte d'entrée des retards dits légitimes, détaillés ci-dessous.</li>
       </ul>
       <p>Pour situer la livraison dans l'ensemble du parcours, voir <a href="/blog/vefa-achat-sur-plan-etapes-garanties">les étapes d'un achat en VEFA</a>.</p>
-      
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-2">
       <h2 id="suspension">Intempéries, grève, entreprise défaillante&nbsp;: quels retards sont «&nbsp;légitimes&nbsp;»&nbsp;?</h2>
-      <p><strong>Seules les causes écrites dans votre contrat peuvent repousser la date, et le vendeur doit les justifier de la façon prévue par la clause.</strong> D'après service-public.gouv.fr, beaucoup de contrats de VEFA contiennent une clause de retard légitime. Elle vise le plus souvent les intempéries, les grèves, la faillite d'un sous-traitant ou la force majeure. Quand elle s'applique, la livraison est reportée sans indemnité.</p>
+      <p class="mag-attaque"><strong>Seules les causes écrites dans votre contrat peuvent repousser la date, et le vendeur doit les justifier de la façon prévue par la clause.</strong> D'après service-public.gouv.fr, beaucoup de contrats de VEFA contiennent une clause de retard légitime. Elle vise le plus souvent les intempéries, les grèves, la faillite d'un sous-traitant ou la force majeure. Quand elle s'applique, la livraison est reportée sans indemnité.</p>
       <p>La Cour de cassation s'est prononcée plusieurs fois sur ces clauses. Quatre décisions aident à lire la vôtre&nbsp;:</p>
-      <div class="post-table-wrap" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
+      <div class="post-table-wrap mag-t3" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
         <caption>Clauses de délai en VEFA&nbsp;: quatre décisions de la troisième chambre civile de la Cour de cassation</caption>
         <thead><tr><th scope="col">Décision</th><th scope="col">Ce qui était en cause</th><th scope="col">Ce qu'il faut en retenir</th></tr></thead>
         <tbody>
-          <tr><th scope="row">24 octobre 2012, n°&nbsp;11-17.800</th><td>Une prolongation pour intempéries et défaillance d'une entreprise, avec attestation de l'architecte ou du bureau d'études</td><td>La clause n'est pas abusive</td></tr>
-          <tr><th scope="row">23 mai 2019, n°&nbsp;18-14.212</th><td>Un report égal au double de la durée de suspension constatée</td><td>La clause n'est pas abusive&nbsp;: un jour justifié peut en valoir deux</td></tr>
-          <tr><th scope="row">2 mai 2024, n°&nbsp;22-20.477 (inédit)</th><td>Le simple retard de deux entreprises, présenté par le vendeur comme une «&nbsp;défaillance&nbsp;»</td><td>Selon la lecture de cette clause retenue par les juges, un retard ne suffisait pas&nbsp;: il fallait que le vendeur ait dû résilier le marché après mise en demeure</td></tr>
-          <tr><th scope="row">14 février 2019, n°&nbsp;17-31.665</th><td>Un acheteur réclamait réparation du retard alors qu'il avait lui-même payé en retard</td><td>Le vendeur peut opposer les retards de paiement de l'acheteur, même si le contrat les sanctionne déjà par des pénalités</td></tr>
+          <tr><th scope="row" data-mag-l="Décision">24 octobre 2012, n°&nbsp;11-17.800</th><td data-mag-l="Ce qui était en cause">Une prolongation pour intempéries et défaillance d'une entreprise, avec attestation de l'architecte ou du bureau d'études</td><td data-mag-l="Ce qu'il faut en retenir">La clause n'est pas abusive</td></tr>
+          <tr><th scope="row" data-mag-l="Décision">23 mai 2019, n°&nbsp;18-14.212</th><td data-mag-l="Ce qui était en cause">Un report égal au double de la durée de suspension constatée</td><td data-mag-l="Ce qu'il faut en retenir">La clause n'est pas abusive&nbsp;: un jour justifié peut en valoir deux</td></tr>
+          <tr><th scope="row" data-mag-l="Décision">2 mai 2024, n°&nbsp;22-20.477 (inédit)</th><td data-mag-l="Ce qui était en cause">Le simple retard de deux entreprises, présenté par le vendeur comme une «&nbsp;défaillance&nbsp;»</td><td data-mag-l="Ce qu'il faut en retenir">Selon la lecture de cette clause retenue par les juges, un retard ne suffisait pas&nbsp;: il fallait que le vendeur ait dû résilier le marché après mise en demeure</td></tr>
+          <tr><th scope="row" data-mag-l="Décision">14 février 2019, n°&nbsp;17-31.665</th><td data-mag-l="Ce qui était en cause">Un acheteur réclamait réparation du retard alors qu'il avait lui-même payé en retard</td><td data-mag-l="Ce qu'il faut en retenir">Le vendeur peut opposer les retards de paiement de l'acheteur, même si le contrat les sanctionne déjà par des pénalités</td></tr>
         </tbody>
       </table></div>
       <p>Deux conséquences pratiques. Une clause de suspension défavorable n'est pas forcément contestable&nbsp;: elle se négocie, ou s'accepte, avant de signer. Et vos propres paiements doivent être à jour avant de réclamer quoi que ce soit.</p>
@@ -285,10 +290,12 @@
         <p class="post-conseil-titre">Conseil de terrain</p>
         <p>Demandez le détail jour par jour, pas un total. Pour les intempéries&nbsp;: les dates, le lieu du relevé et l'attestation prévue par le contrat. Pour une entreprise&nbsp;: son lot, la date de la mise en demeure et celle de la résiliation. Un vendeur qui a suivi son chantier dispose de ces pièces.</p>
       </aside>
-      
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-3">
       <h2 id="calcul">Comment calculer le retard réel, exemple à l'appui</h2>
-      <p><strong>Partez de la date de l'acte, ajoutez les jours de suspension justifiés selon la règle du contrat, puis comptez jusqu'à la livraison.</strong> L'exemple suivant est fictif. Il suppose une livraison prévue au plus tard le 30 juin, 22 jours de suspension justifiés, un logement livré le 30 septembre et une pénalité contractuelle de 50&nbsp;€ par jour.</p>
-      <div class="post-table-wrap" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
+      <p class="mag-attaque"><strong>Partez de la date de l'acte, ajoutez les jours de suspension justifiés selon la règle du contrat, puis comptez jusqu'à la livraison.</strong> L'exemple suivant est fictif. Il suppose une livraison prévue au plus tard le 30 juin, 22 jours de suspension justifiés, un logement livré le 30 septembre et une pénalité contractuelle de 50&nbsp;€ par jour.</p>
+      <div class="post-table-wrap mag-t2" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
         <caption>Exemple fictif&nbsp;: même chantier, deux clauses différentes</caption>
         <thead><tr><th scope="col">Étape du calcul</th><th scope="col">Report simple</th><th scope="col">Report doublé par la clause</th></tr></thead>
         <tbody>
@@ -300,9 +307,11 @@
         </tbody>
       </table></div>
       <p>Vérifiez aussi l'unité de compte. Certaines clauses parlent de jours calendaires, d'autres de jours ouvrés ou «&nbsp;d'intempéries&nbsp;», et le résultat change. Si une cause de suspension est contestable, faites le calcul avec et sans&nbsp;: l'écart montre ce qui est réellement en jeu.</p>
-      
-      <h2 id="penalites">Pénalités de retard en VEFA&nbsp;: combien peut-on réclamer&nbsp;?</h2>
-      <p><strong>Le montant est celui de votre contrat, et il n'y en a pas si le contrat n'en prévoit pas.</strong> Service-public.gouv.fr range la pénalité de retard parmi les mentions éventuelles de l'acte de vente. Pour la réclamer, il faut une clause pénale et un retard réel, non couvert par une cause légitime de suspension.</p>
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-4">
+      <h2 id="penalites">Pénalités de retard en VEFA&nbsp;: combien <span class="mag-ns">peut-on</span> réclamer&nbsp;?</h2>
+      <p class="mag-attaque"><strong>Le montant est celui de votre contrat, et il n'y en a pas si le contrat n'en prévoit pas.</strong> Service-public.gouv.fr range la pénalité de retard parmi les mentions éventuelles de l'acte de vente. Pour la réclamer, il faut une clause pénale et un retard réel, non couvert par une cause légitime de suspension.</p>
       <p>Méfiez-vous d'un chiffre souvent repris en ligne&nbsp;: 1/3&nbsp;000 du prix par jour de retard. Ce minimum est fixé par l'article R231-14 du CCH pour le contrat de construction de maison individuelle, un autre contrat que la VEFA.</p>
       <p>L'article 1231-5 du Code civil encadre les clauses pénales. Deux règles sont utiles ici&nbsp;:</p>
       <ul>
@@ -310,31 +319,35 @@
         <li>le juge peut réduire une pénalité manifestement excessive ou augmenter une pénalité manifestement dérisoire.</li>
       </ul>
       <p>La première explique pourquoi il ne faut pas se contenter d'échanges téléphoniques&nbsp;: c'est la lettre de mise en demeure qui sécurise la demande.</p>
-      
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-5">
       <h2 id="recours">Quels sont les recours en cas de retard de livraison&nbsp;?</h2>
-      <p><strong>Quatre voies existent&nbsp;: suspendre le paiement du solde, réclamer les pénalités, demander des dommages-intérêts ou faire annuler la vente.</strong> Service-public.gouv.fr les décrit ainsi, avec des conditions différentes&nbsp;:</p>
-      <div class="post-table-wrap" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
+      <p class="mag-attaque"><strong>Quatre voies existent&nbsp;: suspendre le paiement du solde, réclamer les pénalités, demander des <span class="mag-ns mag-ns-l">dommages-intérêts</span> ou faire annuler la vente.</strong> Service-public.gouv.fr les décrit ainsi, avec des conditions différentes&nbsp;:</p>
+      <div class="post-table-wrap mag-t3" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
         <caption>Les recours de l'acheteur en cas de retard non justifié</caption>
         <thead><tr><th scope="col">Recours</th><th scope="col">Condition</th><th scope="col">Point de vigilance</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Ne pas payer le solde</th><td>Le logement n'est pas livré</td><td>Avec une clause résolutoire, le vendeur peut faire délivrer un commandement de payer&nbsp;: vous avez alors un mois pour payer ou saisir le juge</td></tr>
-          <tr><th scope="row">Pénalités de retard</th><td>Une clause pénale et un retard sans cause légitime</td><td>Mise en demeure à envoyer&nbsp;; montant fixé par le contrat, que le juge peut réviser</td></tr>
-          <tr><th scope="row">Dommages-intérêts</th><td>Un préjudice prouvé</td><td>Demande possible seule ou en complément d'un autre recours&nbsp;; le juge apprécie</td></tr>
-          <tr><th scope="row">Résolution de la vente</th><td>Un retard suffisamment grave, par une clause du contrat ou par décision du juge</td><td>Avocat nécessaire&nbsp;; appréciation au cas par cas</td></tr>
+          <tr><th scope="row" data-mag-l="Recours">Ne pas payer le solde</th><td data-mag-l="Condition">Le logement n'est pas livré</td><td data-mag-l="Point de vigilance">Avec une clause résolutoire, le vendeur peut faire délivrer un commandement de payer&nbsp;: vous avez alors un mois pour payer ou saisir le juge</td></tr>
+          <tr><th scope="row" data-mag-l="Recours">Pénalités de retard</th><td data-mag-l="Condition">Une clause pénale et un retard sans cause légitime</td><td data-mag-l="Point de vigilance">Mise en demeure à envoyer&nbsp;; montant fixé par le contrat, que le juge peut réviser</td></tr>
+          <tr><th scope="row" data-mag-l="Recours">Dommages-intérêts</th><td data-mag-l="Condition">Un préjudice prouvé</td><td data-mag-l="Point de vigilance">Demande possible seule ou en complément d'un autre recours&nbsp;; le juge apprécie</td></tr>
+          <tr><th scope="row" data-mag-l="Recours">Résolution de la vente</th><td data-mag-l="Condition">Un retard suffisamment grave, par une clause du contrat ou par décision du juge</td><td data-mag-l="Point de vigilance">Avocat nécessaire&nbsp;; appréciation au cas par cas</td></tr>
         </tbody>
       </table></div>
       <p>Le refus de payer est tentant, car il paraît simple. C'est pourtant le recours à manier avec le plus de prudence&nbsp;: service-public.gouv.fr conseille de consulter un avocat avant. Il ne faut pas non plus le confondre avec la consignation du solde. Celle-ci sert lorsque le logement est livré avec des défauts, comme l'explique notre <a href="/blog/reception-appartement-neuf-reserves-checklist">checklist de réception d'un appartement neuf</a>.</p>
       <p><strong>Et si le chantier s'arrête pour de bon&nbsp;?</strong> La situation change de nature. L'acte de vente doit justifier d'une garantie financière d'achèvement ou de remboursement. La première apporte les fonds nécessaires pour terminer l'immeuble (service-public.gouv.fr)&nbsp;; ce n'est pas une indemnité de retard. Le nom du garant figure dans votre acte.</p>
-      
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-6 mag-etapes">
       <h2 id="demarches">Que faire, dans quel ordre&nbsp;? Les six étapes</h2>
-      <p><strong>Écrivez d'abord, chiffrez ensuite, et ne saisissez le juge qu'après une tentative d'accord.</strong> Cet ordre construit votre dossier au fur et à mesure.</p>
+      <p class="mag-attaque"><strong>Écrivez d'abord, chiffrez ensuite, et ne saisissez le juge qu'après une tentative d'accord.</strong> Cet ordre construit votre dossier au fur et à mesure.</p>
       <ol>
-        <li><strong>Relire l'acte.</strong> Relevez la date, les causes de suspension, le mode de preuve prévu, la clause pénale et la clause résolutoire.</li>
-        <li><strong>Demander une explication écrite.</strong> Nouvelle date, cause du retard, nombre de jours, justificatifs. Un courriel suffit à ce stade.</li>
-        <li><strong>Calculer.</strong> Retard réel, pénalités éventuelles, dépenses déjà supportées.</li>
-        <li><strong>Mettre en demeure</strong> par lettre recommandée avec avis de réception, si la réponse ne vient pas ou ne convainc pas.</li>
-        <li><strong>Chercher un accord.</strong> Un geste sur le solde ou la prise en charge d'un loyer peut éviter une procédure. Faites-le écrire et signer. L'agence départementale d'information sur le logement (ADIL) peut vous renseigner.</li>
-        <li><strong>Saisir le tribunal</strong> si rien n'aboutit&nbsp;: tribunal de proximité jusqu'à 10&nbsp;000&nbsp;€, tribunal judiciaire au-delà. L'avocat peut être obligatoire selon la procédure et le montant (service-public.gouv.fr).</li>
+        <li><span class="mag-intitule"><strong>Relire l'acte.</strong></span> Relevez la date, les causes de suspension, le mode de preuve prévu, la clause pénale et la clause résolutoire.</li>
+        <li><span class="mag-intitule"><strong>Demander une explication écrite.</strong></span> Nouvelle date, cause du retard, nombre de jours, justificatifs. Un courriel suffit à ce stade.</li>
+        <li><span class="mag-intitule"><strong>Calculer.</strong></span> Retard réel, pénalités éventuelles, dépenses déjà supportées.</li>
+        <li><span class="mag-intitule"><strong>Mettre en demeure</strong></span> par lettre recommandée avec avis de réception, si la réponse ne vient pas ou ne convainc pas.</li>
+        <li><span class="mag-intitule"><strong>Chercher un accord.</strong></span> Un geste sur le solde ou la prise en charge d'un loyer peut éviter une procédure. Faites-le écrire et signer. L'agence départementale d'information sur le logement (ADIL) peut vous renseigner.</li>
+        <li><span class="mag-intitule"><strong>Saisir le tribunal</strong></span> si rien n'aboutit&nbsp;: tribunal de proximité jusqu'à 10&nbsp;000&nbsp;€, tribunal judiciaire au-delà. L'avocat peut être obligatoire selon la procédure et le montant (service-public.gouv.fr).</li>
       </ol>
       <h3>Modèle de mise en demeure pour un retard de livraison</h3>
       <p>À adapter à votre contrat, et à faire relire si les sommes sont importantes&nbsp;:</p>
@@ -345,10 +358,12 @@
         <p>[Si l'acte contient une clause pénale] Je vous demande également le paiement des pénalités prévues à la page [numéro] de l'acte.</p>
         <p>Je réserve l'ensemble de mes droits, notamment au titre des préjudices subis.</p>
       </blockquote>
-      
-      <h2 id="prejudice">Loyer, prêt, garde-meubles&nbsp;: quelles dépenses peut-on faire valoir&nbsp;?</h2>
-      <p><strong>Celles que le retard vous a réellement causées et que vous pouvez prouver.</strong> Service-public.gouv.fr cite les frais de relogement, les loyers perdus pour un investissement locatif, le garde-meubles, les intérêts intercalaires, les cotisations d'assurance payées pour rien et le préjudice moral. Pour chacun, gardez la pièce correspondante&nbsp;:</p>
-      <div class="post-table-wrap" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-7">
+      <h2 id="prejudice">Loyer, prêt, <span class="mag-ns">garde-meubles&nbsp;:</span> quelles dépenses <span class="mag-ns">peut-on</span> faire valoir&nbsp;?</h2>
+      <p class="mag-attaque"><strong>Celles que le retard vous a réellement causées et que vous pouvez prouver.</strong> Service-public.gouv.fr cite les frais de relogement, les loyers perdus pour un investissement locatif, le garde-meubles, les intérêts intercalaires, les cotisations d'assurance payées pour rien et le préjudice moral. Pour chacun, gardez la pièce correspondante&nbsp;:</p>
+      <div class="post-table-wrap mag-t2" tabindex="0" role="region" aria-label="Tableau (défilement horizontal sur mobile)"><table class="post-table">
         <caption>Préjudices cités par service-public.gouv.fr et preuves utiles</caption>
         <thead><tr><th scope="col">Dépense ou perte</th><th scope="col">Preuve à conserver</th></tr></thead>
         <tbody>
@@ -364,9 +379,11 @@
         <p class="post-conseil-titre">Conseil de terrain</p>
         <p>Ne donnez pas congé de votre location et ne fixez pas votre déménagement sur une date annoncée oralement. Attendez la convocation écrite à la livraison, et gardez une solution de repli pour les semaines qui suivent.</p>
       </aside>
-      
+      </section>
+
+      <section class="mag-w mag-ch mag-ch-8 mag-controle">
       <h2 id="avant-de-signer">Avant de signer&nbsp;: huit points à vérifier dans la clause de délai</h2>
-      <p><strong>Le meilleur moment pour traiter un retard est avant la signature.</strong> Le projet d'acte vous est transmis au moins un mois avant le rendez-vous chez le notaire&nbsp;: utilisez ce mois pour poser ces questions.</p>
+      <p class="mag-attaque"><strong>Le meilleur moment pour traiter un retard est avant la signature.</strong> Le projet d'acte vous est transmis au moins un mois avant le rendez-vous chez le notaire&nbsp;: utilisez ce mois pour poser ces questions.</p>
       <ul class="post-checklist">
         <li>La date limite est-elle précise, au mois ou au trimestre près&nbsp;?</li>
         <li>Vise-t-elle l'achèvement de l'immeuble ou la livraison du logement&nbsp;?</li>
@@ -378,11 +395,15 @@
         <li>Votre prêt et votre bail actuel supportent-ils plusieurs mois de décalage&nbsp;?</li>
       </ul>
       <p>Ces points complètent les <a href="/blog/visite-programme-immobilier-neuf-questions">27 questions à poser lors de la visite d'un programme neuf</a>. Votre notaire peut demander au vendeur de préciser une clause floue avant la signature.</p>
+      </section>
+
       <aside class="post-callout post-callout--programme" aria-label="Le programme 59 Cézanne">
-        <p class="post-callout-title">Le programme 59 Cézanne</p>
+        <p class="post-callout-title">Le programme <span class="mag-ns">59 Cézanne</span></p>
         <p>Nous sommes promoteur&nbsp;: ce guide décrit aussi les règles qui s'appliquent à nous. La résidence du 59 avenue Paul Cézanne, à Aix-en-Provence, est vendue en l'état futur d'achèvement. Calendrier de livraison&nbsp;: nous contacter. Des photos et vidéos datées du <a href="/logements#chantier">chantier</a> sont publiées sur la page des logements.</p>
         <p><a class="btn btn-outline-dark" href="/contact">Nous contacter</a></p>
       </aside>
+
+      <div class="mag-w mag-fin">
       <section class="post-faq" id="faq" aria-labelledby="faq-titre">
         <h2 id="faq-titre">Questions fréquentes</h2>
         <details>
@@ -418,9 +439,7 @@
           <p>Les carnets des Lauves sont écrits par l'équipe de PONTHIEU DH (anciennement Ponthieu Développement Holding), le promoteur aixois fondé en 2001 qui construit la résidence 59 Cézanne, avenue Paul Cézanne. Notre règle&nbsp;: répondre d'abord, citer une source officielle datée pour chaque chiffre, et dire quand une donnée n'existe pas. Une erreur, une question&nbsp;? <a href="/contact">Écrivez-nous</a>.</p>
         </div>
       </aside>
-
       <p class="post-disclaimer">Information générale, à la date de rédaction (décembre 2026). Elle ne constitue pas un conseil juridique personnalisé&nbsp;: rapprochez-vous de votre notaire, d'un avocat ou de l'ADIL de votre département.</p>
-
       <section class="post-sources" id="sources" aria-labelledby="sources-titre">
         <h2 id="sources-titre">Sources</h2>
         <ul>
@@ -437,6 +456,7 @@
         </ul>
         <p class="post-credits">Crédit photographique&nbsp;: pièce aux murs en plaques de plâtre, <a href="https://commons.wikimedia.org/wiki/File:Doublage.jpg" rel="noopener" target="_blank">«&nbsp;Doublage&nbsp;»</a>, photographie de Haldati (2015), licence <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener" target="_blank">CC BY-SA 4.0</a>, redimensionnée, éclaircie et convertie au format WebP.</p>
       </section>
+      </div>
 
     </article>
   </div>
@@ -444,7 +464,7 @@
   <section class="post-cta fond-brun has-trait" aria-labelledby="cta-titre">
     <div class="container">
       <p class="script script--blanc" data-lang-fr="Parlons-en" data-lang-en="Let&#39;s talk">Parlons-en</p>
-      <h2 id="cta-titre">Une question sur la résidence 59 Cézanne ?</h2>
+      <h2 id="cta-titre">Une question sur la résidence <span class="mag-ns">59 Cézanne ?</span></h2>
       <p class="post-cta-lead">Notre équipe répond à vos questions sur le programme et peut vous transmettre la plaquette. Le calendrier de livraison se demande directement.</p>
       <p class="post-cta-dispo"><span data-lang-fr="Dernières disponibilités&nbsp;: un 4 pièces de 138&nbsp;m² avec jardin et un duplex de 206&nbsp;m² avec ascenseur privatif" data-lang-en="Last homes available: a 138&nbsp;m² four-room apartment with a garden and a 206&nbsp;m² duplex with a private lift">Dernières disponibilités&nbsp;: un 4 pièces de 138&nbsp;m² avec jardin et un duplex de 206&nbsp;m² avec ascenseur privatif</span>.</p>
       <p class="post-cta-actions">
