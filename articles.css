@@ -1054,3 +1054,10 @@
   .mag figure, .mag tr { break-inside: avoid; }
 }
 @media (max-width: 999px) { .mag .mag-groupe > .post-conseil:not(:last-child) { margin-bottom: 2.25rem; } }
+
+/* Légendes des photos : une ligne discrète, alignée sur la marge quand l'image va d'un bord à l'autre */
+.mag .post-figure figcaption { max-width: 46rem; margin: 0.75rem 0 0; font-size: 0.9rem; line-height: 1.5; color: var(--gris); text-wrap: pretty; }
+.mag :is(.mag-pleine, .mag-bande, .mag-large) > figcaption { padding-inline: var(--m); }
+.mag .mag-gauche > figcaption { padding-left: var(--m); }
+@media (max-width: 999px) { .mag :is(.mag-gauche, .mag-droite, .mag-marge, .post-figure[class="post-figure"]) > figcaption { padding-inline: var(--m); } }
+@media (min-width: 1000px) { .mag .mag-large > figcaption { padding-inline: 0; } }
